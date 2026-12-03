@@ -39,7 +39,7 @@ Route::post('logout', [AuthController::class,'logout'])->middleware('auth:sanctu
 Route::get('/user', function (Request $request) {
     return $request->user();
 })->middleware('auth:sanctum');
-
+//jj
 // Protected routes
 Route::middleware('auth:sanctum')->group(function () {
 
